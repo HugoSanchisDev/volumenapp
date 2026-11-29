@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-22",
+ "actualizado": "2026-11-29",
  "fuente": "Precios: API pública de tienda.mercadona.es. Nutrición: Open Food Facts (ODbL).",
  "productos": {
   "avena": {
@@ -254,7 +254,7 @@
    "precio": 1.7,
    "formato": "0.3 l",
    "url": "https://tienda.mercadona.es/product/31309/claras-huevo-liquidas-pasteurizadas-botella",
-   "foto": "https://prod-mercadona.imgix.net/images/b40abf149eb42080eb449e0bdc83bda0.jpg?fit=crop&h=300&w=300",
+   "foto": "https://prod-mercadona.imgix.net/images/45e318c6bf3440335db596f502c55b5f.jpg?fit=crop&h=300&w=300",
    "ean": "8411384009855",
    "precio_kg": 5.67,
    "nutricion": {
@@ -278,7 +278,7 @@
     "k": 46,
     "p": 8.0,
     "c": 3.5,
-    "f": 0.5,
+    "f": 0.1,
     "fuente": "Open Food Facts"
    }
   },

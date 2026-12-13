@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-13",
  "fuente": "Precios: API pública de tienda.mercadona.es. Nutrición: Open Food Facts (ODbL).",
  "productos": {
   "avena": {
@@ -426,7 +426,8 @@
     "c": 6.9,
     "f": 54.0,
     "fuente": "Open Food Facts"
-   }
+   },
+   "error": "HTTP 404: revisa el id de este producto"
   },
   "salteado": {
    "id": "11617",

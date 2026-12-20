@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-20",
  "fuente": "Precios: API pública de tienda.mercadona.es. Nutrición: Open Food Facts (ODbL).",
  "productos": {
   "avena": {
@@ -356,7 +356,7 @@
    "precio": 4.0,
    "formato": "1.0 l",
    "url": "https://tienda.mercadona.es/product/4740/aceite-oliva-virgen-extra-hacendado-botella",
-   "foto": "https://prod-mercadona.imgix.net/images/a5648e373920a10023a7ab6304eb0dc0.jpg?fit=crop&h=300&w=300",
+   "foto": "https://prod-mercadona.imgix.net/images/e29da3cf3dee4106afc90a874115b8c9.jpg?fit=crop&h=300&w=300",
    "ean": "8402001001185",
    "precio_kg": 4.0,
    "nutricion": {

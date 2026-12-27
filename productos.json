@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-27",
  "fuente": "Precios: API pública de tienda.mercadona.es. Nutrición: Open Food Facts (ODbL).",
  "productos": {
   "avena": {
@@ -373,7 +373,7 @@
    "precio": 3.87,
    "formato": "0.73 kg",
    "url": "https://tienda.mercadona.es/product/3858/aguacates-bandeja",
-   "foto": "https://prod-mercadona.imgix.net/images/3626a39afce23381b73d55fb7a4a3c7d.jpg?fit=crop&h=300&w=300",
+   "foto": "https://prod-mercadona.imgix.net/images/3626a39afce23381b73d55fb7a4a3c7d.jpeg?fit=crop&h=300&w=300",
    "ean": "2105400038580",
    "precio_kg": 5.3
   },
